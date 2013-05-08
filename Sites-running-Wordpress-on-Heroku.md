@@ -4,4 +4,5 @@ List of sites currently running Wordpress on Heroku
 |---|---|
 |Wordpress on Heroku Sample Site|https://wordpress-on-heroku.herokuapp.com/|
 |Wordpress on Heroku Sample Site|https://www.hitchlab.com/|
+|incrediblue company blog|http://blog.incrediblue.com/|
 Please feel free to add your own site.
