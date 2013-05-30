@@ -6,4 +6,5 @@ List of sites currently running Wordpress on Heroku
 |HitchLab|https://www.hitchlab.com/|
 |incrediblue company blog|http://blog.incrediblue.com/|
 |Thoughts about life|http://www.andrelug.com/|
+|Blog y FAQ de mifirma.com|http://blog.mifirma.com|
 Please feel free to add your own site.
