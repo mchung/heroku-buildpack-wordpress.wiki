@@ -8,4 +8,5 @@ List of sites currently running Wordpress on Heroku
 |Thoughts about life|http://www.andrelug.com/|
 |Blog y FAQ de mifirma.com|http://blog.mifirma.com|
 |Boglr|http://www.boglr.com|
+|Prime Tutor Online|http://www.primetutoronline.com/|
 Please feel free to add your own site.
