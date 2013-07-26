@@ -9,4 +9,5 @@ List of sites currently running Wordpress on Heroku
 |Blog y FAQ de mifirma.com|http://blog.mifirma.com|
 |Boglr|http://www.boglr.com|
 |Prime Tutor Online|http://www.primetutoronline.com/|
+|ComParking|http://comparking.fr/blog|
 Please feel free to add your own site.
