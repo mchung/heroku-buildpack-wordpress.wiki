@@ -10,4 +10,5 @@ List of sites currently running Wordpress on Heroku
 |Boglr|http://www.boglr.com|
 |Prime Tutor Online|http://www.primetutoronline.com/|
 |ComParking|http://comparking.fr/blog|
+|Grace Presbyterian Church|http://www.gracechurchpca.org|
 Please feel free to add your own site.
