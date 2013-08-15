@@ -11,4 +11,5 @@ List of sites currently running Wordpress on Heroku
 |Prime Tutor Online|http://www.primetutoronline.com/|
 |ComParking|http://comparking.fr/blog|
 |Grace Presbyterian Church|http://www.gracechurchpca.org|
+|Blabbermouth.net - the CNN of Metal!|http://www.blabbermouth.net|
 Please feel free to add your own site.
