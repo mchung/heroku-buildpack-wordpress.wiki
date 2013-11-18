@@ -13,4 +13,5 @@ List of sites currently running Wordpress on Heroku
 |ComParking|http://comparking.fr/blog|
 |Grace Presbyterian Church|http://www.gracechurchpca.org|
 |Blabbermouth.net - the CNN of Metal!|http://www.blabbermouth.net|
+|Notekick, the blog|http://blog.notekick.com|
 Please feel free to add your own site.
