@@ -17,4 +17,5 @@ List of sites currently running Wordpress on Heroku
 |Notekick, the blog|http://blog.notekick.com|
 |alain-andre personal website|http://www.alain-andre.fr/|
 |start.me blog|http://blog.start.me|
+|chattyhive blog|http://blog.chattyhive.com|
 Please feel free to add your own site.
