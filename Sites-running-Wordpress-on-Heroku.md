@@ -18,4 +18,5 @@ List of sites currently running Wordpress on Heroku
 |alain-andre personal website|http://www.alain-andre.fr/|
 |start.me blog|http://blog.start.me|
 |chattyhive blog|http://blog.chattyhive.com|
+|mamemimo blog|http://www.mamemimo.com|
 Please feel free to add your own site.
