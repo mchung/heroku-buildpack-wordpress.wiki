@@ -20,4 +20,5 @@ List of sites currently running Wordpress on Heroku
 |chattyhive blog|http://blog.chattyhive.com|
 |mamemimo blog|http://www.mamemimo.com|
 |LearnRev blog|http://blog.learnrev.com|
+|Thinking and Computing|http://www.thinkingandcomputing.com|
 Please feel free to add your own site.
