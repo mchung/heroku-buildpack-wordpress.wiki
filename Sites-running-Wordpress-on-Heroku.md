@@ -21,4 +21,5 @@ List of sites currently running Wordpress on Heroku
 |mamemimo blog|http://www.mamemimo.com|
 |LearnRev blog|http://blog.learnrev.com|
 |Thinking and Computing|http://www.thinkingandcomputing.com|
+|Alex Rusenhack CAD|http://ruzalex.com|
 Please feel free to add your own site.
