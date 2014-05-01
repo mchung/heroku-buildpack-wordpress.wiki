@@ -22,4 +22,5 @@ List of sites currently running Wordpress on Heroku
 |LearnRev blog|http://blog.learnrev.com|
 |Thinking and Computing|http://www.thinkingandcomputing.com|
 |Alex Rusenhack CAD|http://ruzalex.com|
+|Rohi Christian Church|http://www.rohichurch.org|
 Please feel free to add your own site.
