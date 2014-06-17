@@ -1,4 +1,4 @@
-List of sites currently running Wordpress on Heroku
+List of sites currently running WordPress on Heroku
 
 |Name|Website|
 |---|---|
