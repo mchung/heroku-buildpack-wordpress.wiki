@@ -23,4 +23,5 @@ List of sites currently running WordPress on Heroku
 |Thinking and Computing|http://www.thinkingandcomputing.com|
 |Alex Rusenhack CAD|http://ruzalex.com|
 |Rohi Christian Church|http://www.rohichurch.org|
+news blog|http://www.newsnow.ga|
 Please feel free to add your own site.
