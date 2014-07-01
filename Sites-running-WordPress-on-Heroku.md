@@ -25,4 +25,5 @@ List of sites currently running WordPress on Heroku
 |Rohi Christian Church|http://www.rohichurch.org|
 |news now|http://www.newsnow.ga|
 |Technology Tit Bits!|http://www.howtech.ga|
+|Vidsy|http://www.vidsy.com|
 Please feel free to add your own site.
