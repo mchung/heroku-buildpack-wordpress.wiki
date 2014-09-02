@@ -26,4 +26,5 @@ List of sites currently running WordPress on Heroku
 |news now|http://www.newsnow.ga|
 |Technology Tit Bits!|http://www.howtech.ga|
 |Vidsy|http://www.vidsy.com|
+|80,000 Hours|https://80000hours.org|
 Please feel free to add your own site.
