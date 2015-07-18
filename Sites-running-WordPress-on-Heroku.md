@@ -29,4 +29,5 @@ List of sites currently running WordPress on Heroku
 |Technology Tit Bits!|http://www.howtech.ga|
 |Vidsy|http://www.vidsy.com|
 |80,000 Hours|https://80000hours.org|
+|Adhiguna sabril personal blog|http://www.adhigunasabril.com/|
 Please feel free to add your own site.
